@@ -165,11 +165,27 @@
                     <artifactId>dependency-check-maven</artifactId>
                     <version>${owasp-dependency-check-plugin.version}</version>
                     <configuration>
+                        <!-- Disable analyzers not needed for Java projects -->
                         <assemblyAnalyzerEnabled>false</assemblyAnalyzerEnabled>
                         <nugetconfAnalyzerEnabled>false</nugetconfAnalyzerEnabled>
                         <nuspecAnalyzerEnabled>false</nuspecAnalyzerEnabled>
                         <retireJsAnalyzerEnabled>false</retireJsAnalyzerEnabled>
                         <nodeAnalyzerEnabled>false</nodeAnalyzerEnabled>
+                        <!-- Enhanced security configuration -->
+                        <failBuildOnCVSS>8.0</failBuildOnCVSS> <!-- Fail build on High severity CVEs -->
+                        <formats>
+                            <format>HTML</format>
+                            <format>JSON</format>
+                            <format>XML</format>
+                        </formats>
+                        <!-- Update NVD data automatically -->
+                        <autoUpdate>true</autoUpdate>
+                        <!-- Enable JAR analyzer for comprehensive scanning -->
+                        <jarAnalyzerEnabled>true</jarAnalyzerEnabled>
+                        <!-- Suppress known false positives if any -->
+                        <suppressionFiles>
+                            <!-- Add suppression file path if needed: <suppressionFile>owasp-suppress.xml</suppressionFile> -->
+                        </suppressionFiles>
                     </configuration>
                 </plugin>
             </plugins>
