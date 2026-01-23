@@ -1144,7 +1144,7 @@ After creating your DataStax Luna Pulsar tenant, note the auto generated token, 
 ----
 pulsar.client.serviceUrl=pulsar+ssl://pulsar-aws-eucentral1.streaming.datastax.com:6651
 pulsar.client.authPluginClassName=org.apache.pulsar.client.impl.auth.AuthenticationToken
-pulsar.client.authParams=token:eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE2ODY4MTc4MzQsImlzcyI6ImRhdGFzdGF4Iiwic3ViIjoiY2xpZW50OzA3NGZhOTI4LThiODktNDBhNC04MDEzLWNlNjVkN2JmZWIwZTtjSEpwWTJWejsyMDI5ODdlOGUyIiwidG9rZW5pZCI6IjIwMjk4N2U4ZTIifQ....
+pulsar.client.authParams=token:YOUR_DATASTAX_LUNA_TOKEN_HERE
 ----
 
 Make sure to create topics beforehand, or enable the _Auto Topic Creation_ in the namespace configuration.
